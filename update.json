@@ -1,15 +1,21 @@
-
 {
   "schema_version": 1,
   "game_name": "EMI: Forest Adventure",
   "game_version": "1.0.0",
-  "content_version": "1.0.0",
+  "content_version": "1.0.1",
   "minimum_supported_version": "1.0.0",
   "maintenance": false,
-  "update_message": "Welcome to EMI!",
-  "content_packs": [],
+  "update_message": "EMI Content Update 1.0.1 is available!",
+  "content_packs": [
+    {
+      "id": "emi_content_101",
+      "version": "1.0.1",
+      "url": "https://github.com/yyyupiik-sys/EMI-Updates/releases/download/v1.0.1/emi.v44.pck",
+      "file_name": "emi.v44.pck",
+      "size": 0
+    }
+  ],
   "changelog": [
-    "EMI online update system initialized",
-    "More adventures coming soon"
+    "EMI Content Update 1.0.1"
   ]
 }
